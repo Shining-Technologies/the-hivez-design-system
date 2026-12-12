@@ -5,13 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Hivez Design System</title>
     <meta name="description" content="The Hivez design system: foundations, components and patterns, rendered live from the client's real components in every theme and mode." />
-    <!-- The interim Hivez "H" tile (client/public/favicon.svg), inlined so the site has no asset outside this folder. -->
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='9.68' fill='%23F6B900'/%3E%3Cg fill='%231F1A0E'%3E%3Crect x='11.5' y='10' width='5.5' height='24' rx='1.25'/%3E%3Crect x='27' y='10' width='5.5' height='24' rx='1.25'/%3E%3Crect x='16' y='19.25' width='12' height='5'/%3E%3C/g%3E%3C/svg%3E"
-    />
-    <script type="module" crossorigin src="./assets/index-BnXkxsGC.js"></script>
+    <!-- The Hivez mark (client/public/favicon-32.png), inlined so the site has no asset outside this folder. -->
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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" />
+    <script type="module" crossorigin src="./assets/index-Dg8pYqI2.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/chunk-QTnfLwEv.js">
     <link rel="modulepreload" crossorigin href="./assets/react-sKtkuLrH.js">
     <link rel="modulepreload" crossorigin href="./assets/dist-BgF7tE4B.js">
@@ -19,10 +15,9 @@
     <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-DsKLSDJq.js">
     <link rel="modulepreload" crossorigin href="./assets/dist-D03TnIeH.js">
     <link rel="modulepreload" crossorigin href="./assets/dist-BNXVx934.js">
-    <link rel="modulepreload" crossorigin href="./assets/layers-C6cgBL1W.js">
-    <link rel="modulepreload" crossorigin href="./assets/utils-DnmOggk1.js">
-    <link rel="modulepreload" crossorigin href="./assets/createLucideIcon-CvHj5PR-.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BU4DMhTj.css">
+    <link rel="modulepreload" crossorigin href="./assets/layers-vdbOGsJE.js">
+    <link rel="modulepreload" crossorigin href="./assets/utils-DZ68Qf3F.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DXZE8tLm.css">
   </head>
   <body>
     <div id="root"></div>

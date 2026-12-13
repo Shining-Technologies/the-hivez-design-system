@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DsKLSDJq.js";import{DriveFrame as t}from"./drive-k1xlpvEO.js";var n=e();function r(){return(0,n.jsx)(t,{initialView:`trash`})}export{r as default};

@@ -1,0 +1,1 @@
+import"./chunk-QTnfLwEv.js";import{t as e}from"./react-sKtkuLrH.js";import{t}from"./jsx-runtime-DsKLSDJq.js";import{n}from"./utils-DZ68Qf3F.js";e();var r=t();function i({className:e,as:t=`div`,...i}){return(0,r.jsx)(t,{"data-slot":`skeleton`,"aria-hidden":!0,className:n(`skeleton-shimmer rounded-md bg-accent`,t===`span`&&`block`,e),...i})}export{i as t};

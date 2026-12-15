@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DsKLSDJq.js";import{t}from"./ModuleSidebarCreateTrigger-bWJiWSd8.js";var n=e();function r(){return(0,n.jsxs)(`div`,{className:`flex flex-wrap items-center gap-4`,children:[(0,n.jsx)(t,{label:`New meeting`}),(0,n.jsx)(t,{label:`New`,menu:!0})]})}export{r as default};
